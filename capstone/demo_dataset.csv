@@ -1,0 +1,16 @@
+house_id,neighborhood,square_feet,bedrooms,bathrooms,has_garage,sale_date,price_usd
+H101,North Hills,1850,3,2,true,2023-01-15,450000
+H102,South Lake,2400,4,3,true,2023-02-10,580000
+H103,Downtown,1200,2,1,false,2023-03-01,320000
+H104,North Hills,,3,2,yes,2023-03-12,470000
+H105,Westside,3100,5,4,true,2023-04-05,750000
+H106,Downtown,1150,2,1,false,2023-04-18,310000
+H107,North Hills,1900,3,2,true,2023-05-02,460000
+H108,South Lake,2500,4,3,null,2023-05-14,595000
+H109,East Village,1600,3,2,false,2023-05-20,380000
+H110,North Hills,1850,3,2,true,2023-01-15,450000
+H111,Westside,5200,6,5,true,2023-06-01,48000000
+H112,Downtown,950,1,1,no,2023-06-15,
+H113,East Village,1700,3,2,true,2023-07-01,395000
+H114,South Lake,2350,NA,2.5,true,2023-07-19,570000
+H115,North Hills,2000,4,2.5,true,2023-08-03,490000
